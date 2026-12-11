@@ -12,7 +12,7 @@ SHIELD_SPM_PLUGIN_NAMES = %w[react-native-shield-fraud-plugin react-native-shiel
 # 2.3.0 onwards). Single source of truth for both podspecs. Change it with
 # `node scripts/set-ios-sdk-version.js <version>`, which also updates
 # Package.swift and shield-config.json so all three stay in sync.
-SHIELD_IOS_SDK_VERSION = '2.2.0'.freeze
+SHIELD_IOS_SDK_VERSION = '2.3.0'.freeze
 SHIELD_SPM_URL = 'https://github.com/shield-ai-technology/shieldfraud-spm.git'.freeze
 
 # Declares the ShieldFraud SPM dependency on a plugin podspec and installs the
