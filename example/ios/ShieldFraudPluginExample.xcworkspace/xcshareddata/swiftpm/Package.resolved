@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/shield-ai-technology/shieldfraud-spm.git",
       "state" : {
-        "revision" : "a1f001091006ed199686260b376e30fe261bd2b0",
-        "version" : "2.2.0"
+        "revision" : "6296c35ac6d356067286ba993ba7b7696d376ef5",
+        "version" : "2.3.0"
       }
     }
   ],
