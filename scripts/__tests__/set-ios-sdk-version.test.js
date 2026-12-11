@@ -35,11 +35,19 @@ describe('setIosSdkVersion', () => {
     FILES.packageJsons.forEach((file, i) =>
       fs.copyFileSync(file, files.packageJsons[i])
     );
+    // Start every test from fixed versions, not the repository's current pins,
+    // so the tests keep passing after the repository moves to a newer SDK.
+    startAt('2.2.0', '2.6.0');
   });
 
   // Puts the SDK pin and every plugin package at known versions.
   const startAt = (sdk, plugin) => {
-    setIosSdkVersion(sdk, { files, log: () => {}, checkTag: false });
+    setIosSdkVersion(sdk, {
+      files,
+      log: () => {},
+      checkTag: false,
+      allowDowngrade: true,
+    });
     for (const file of files.packageJsons) {
       const content = fs.readFileSync(file, 'utf8');
       fs.writeFileSync(
