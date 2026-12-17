@@ -17,7 +17,7 @@ let package = Package(
         .package(name: "React-GeneratedCode", path: "../../../ios"),
         .package(
             url: "https://github.com/shield-ai-technology/shieldfraud-spm.git",
-            exact: "2.2.0"
+            exact: "2.3.0"
         )
     ],
     targets: [

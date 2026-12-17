@@ -805,9 +805,6 @@ const main = async () => {
         'git add ios/shield_spm.rb Package.swift package.json package.fraud.json package.full.json',
         { cwd: ROOT }
       );
-      if (fs.existsSync(path.join(ROOT, 'example', 'ios', 'Podfile.lock'))) {
-        execSync('git add example/ios/Podfile.lock', { cwd: ROOT });
-      }
       // Xcode's SPM lock file pins the exact ShieldFraud version; keep it in step.
       if (!resolveSpmPackages()) {
         console.warn(
